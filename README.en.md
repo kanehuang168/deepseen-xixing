@@ -1,4 +1,9 @@
-# DeepSeen Method Distiller — 吸星大法
+# 无疆吸星大法 / Wujiang Xixing
+
+Wujiang Skills by DeepSeen. Chinese name: **无疆吸星大法**. Previous title: DeepSeen Method Distiller — 吸星大法. Repository names and skill IDs remain compatible.
+
+[Wujiang Skills catalog](https://github.com/kanehuang168/deepseen-commerce-skills)
+
 
 English | [简体中文](README.md)
 

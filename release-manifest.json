@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-05",
+  "skills": [
+    {
+      "repo": "deepseen-xixing",
+      "skillId": "deepseen-xixing",
+      "displayName": "无疆吸星大法",
+      "version": "1.0.11"
+    }
+  ],
+  "files": {
+    "skills/deepseen-xixing/agents/openai.yaml": "087aea27990bbd03fa9902ffe4d8bf193e16ca347f50c6a8c1ef4ab0582bc5c1",
+    "skills/deepseen-xixing/assets/crossborder-trial-example.en.md": "ac81e90e9a979eaac84205ee960f3944e5d332943fa75aa8f14b66a9d2bb01b4",
+    "skills/deepseen-xixing/assets/crossborder-trial-example.md": "b1915babc633dc43b6b32295891b56cdfd161e43219a1105d7d15f0fe49ec1fd",
+    "skills/deepseen-xixing/assets/demo/catalog.en.json": "07bbc16e736c5fcb3faa20df63fb26a6da0f776f01b2cd4e2cb8c4adb2684ecc",
+    "skills/deepseen-xixing/assets/demo/catalog.json": "a7c29b291eaa3bcf5a9e471edb32aed58171e08728f90ca7f61673ea8fd3ce48",
+    "skills/deepseen-xixing/assets/demo/methods.en.md": "2209f0fb041df4e83e7da74527acf6a777faeab06867c1ea0410d343ceb61602",
+    "skills/deepseen-xixing/assets/demo/methods.md": "e624aba182227b689edec5e00b0eade68a5eea71cd872a7978d83e2c43b97878",
+    "skills/deepseen-xixing/assets/demo/source.en.md": "2231d4539220dc4b2a05fef69d8d766e9aae3dac38a552d49c96a8242307b2d5",
+    "skills/deepseen-xixing/assets/demo/source.md": "ca7c5a5ea59ab61e8f6a0dfd09848341dac09c3e2923fe066466d21a7898f099",
+    "skills/deepseen-xixing/assets/demo-catalog.en.json": "5f5842a3b582d58344fa53e25e59d9e400597574a8c9d5075050acbf64a45d36",
+    "skills/deepseen-xixing/assets/demo-catalog.json": "d7c281690643cf1a2be7f5c50c11148d606da108efa6f52f0eb4f3fe9850c23c",
+    "skills/deepseen-xixing/assets/demo-methods.en.md": "2209f0fb041df4e83e7da74527acf6a777faeab06867c1ea0410d343ceb61602",
+    "skills/deepseen-xixing/assets/demo-methods.md": "e624aba182227b689edec5e00b0eade68a5eea71cd872a7978d83e2c43b97878",
+    "skills/deepseen-xixing/assets/demo-source.en.md": "2231d4539220dc4b2a05fef69d8d766e9aae3dac38a552d49c96a8242307b2d5",
+    "skills/deepseen-xixing/assets/demo-source.md": "ca7c5a5ea59ab61e8f6a0dfd09848341dac09c3e2923fe066466d21a7898f099",
+    "skills/deepseen-xixing/assets/method-absorption-example.en.md": "ed401227b5e94eee780c36acc74e68bc6a5906a769b4cfb164506b0ee5090707",
+    "skills/deepseen-xixing/assets/method-absorption-example.md": "c2d8b2e9018c738394c662988cc4cd4c5ff3c2258793a621568ef211a498397b",
+    "skills/deepseen-xixing/assets/trial-example.en.md": "9728a6348fa55def81686ab2432e2503321385d5067955e0b2554394c0a530f4",
+    "skills/deepseen-xixing/assets/trial-example.md": "5398983bf19dcbb06287c746ec367eab807e2da945d4ba7fbb91802aba23760d",
+    "skills/deepseen-xixing/CHANGELOG.md": "e9fef750cbdd72ae6877f924497ce85d2718549356421b0387a413db871178ee",
+    "skills/deepseen-xixing/LICENSE": "7546ed6a4ded023b253d616fb4ef8dbfa76783a3d3c797c828ce8adfc807d460",
+    "skills/deepseen-xixing/references/candidate-contract.en.md": "c43ca3b8b6872e8ee49887ea1778acef170f1efaef354c06d8a53f485f2d268f",
+    "skills/deepseen-xixing/references/candidate-contract.md": "4a13b067891c8f7af9c42badf8243d5836b95559cf27ef74417fa26445432b3f",
+    "skills/deepseen-xixing/references/evaluation-cases.en.md": "1ee6c02452411ca726bb9abca9c1c4dd90707bbf3349272a1e507d8dde715b78",
+    "skills/deepseen-xixing/references/evaluation-cases.md": "00a7ce95bde3dea93e2ed59dcfcea6bed56def28b2c7e18604b1d0521c876358",
+    "skills/deepseen-xixing/references/method-trial.en.md": "e036bfa7dd6aba1429997d9f833f40187b7928e8703314860207a4ea88830029",
+    "skills/deepseen-xixing/references/method-trial.md": "f8c8e9c281bf8b71523d859994f3e922b3e362a71f52b5e276b59a4384666f7b",
+    "skills/deepseen-xixing/scripts/check_distillation.py": "d1217a5181a1bc78f2bacd70a60fa176b1c48237725fbc3ce662d48abed0bb4d",
+    "skills/deepseen-xixing/SKILL.en.md": "59cfb1761ae8615fde735aacc9876321457989111fe09724e88304054358dc75",
+    "skills/deepseen-xixing/SKILL.md": "36dd8ffa2246c4c5c7e564aae659788bc5ece123e4661a2d1a1d499669333b7e"
+  }
+}

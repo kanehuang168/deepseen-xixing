@@ -1,6 +1,11 @@
 简体中文 | [English](README.en.md)
 
-# DeepSeen 吸星大法
+# 无疆吸星大法
+
+无疆技能系列 · DeepSeen 出品。旧称：DeepSeen 吸星大法。英文仓库名与技能标识保持兼容。
+
+[无疆技能系列总入口](https://github.com/kanehuang168/deepseen-commerce-skills)
+
 
 作者：祥子｜跨境无疆 & DeepSeen AI 创始人，开发 [DeepSeen.ai](https://deepseen.ai) 跨境电商内容创作平台。
 
